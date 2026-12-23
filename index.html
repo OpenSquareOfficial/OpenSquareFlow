@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Open Square Flow</title>
+  <meta name="description" content="Plan. Focus. Achieve. A local-first productivity workspace by Open Square.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="inter-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    /* Apply the saved theme before first paint. */
+    try {
+      var t = (JSON.parse(localStorage.getItem('opensquareflow:data')) || {}).settings.theme;
+      if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.setAttribute('data-theme', 'dark');
+    } catch (e) {
+      if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+</head>
+<body>
+  <div id="loader">Loading your workspace…</div>
+  <noscript><p style="padding:2rem">Open Square Flow needs JavaScript to run.</p></noscript>
+  <script src="icons.js"></script>
+  <script src="store.js"></script>
+  <script src="ui.js"></script>
+  <script src="forms.js"></script>
+  <script src="timer.js"></script>
+  <script src="views-overview.js"></script>
+  <script src="views-work.js"></script>
+  <script src="views-plan.js"></script>
+  <script src="views-insights.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

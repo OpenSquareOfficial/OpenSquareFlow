@@ -1,0 +1,14 @@
+Third-party material included in Open Square Flow
+
+Inter and Inter Display fonts (subset, WOFF)
+  Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+  SIL Open Font License 1.1 - https://openfontlicense.org
+
+Lucide icons (icons.js)
+  Copyright (c) Lucide Contributors; portions Copyright (c) Cole Bemis (Feather)
+  ISC License - https://lucide.dev/license
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+  REGARD TO THIS SOFTWARE.
