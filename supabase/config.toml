@@ -1,0 +1,4 @@
+project_id = "bcjeuwlwtijohbhpksab"
+
+[functions.check-subscription]
+verify_jwt = true
